@@ -91,14 +91,14 @@ class Inbox:
 
 
 def main():
-    ahmed_ = User('Ahmed')
-    hammad_ = User('Hammad')
+    ahmed = User('Ahmed')
+    hammad = User('Hammad')
 
-    ahmed_.send_email(hammad_, 'Hello', 'Hi Hammad, just saying hello!')
-    hammad_.check_inbox()
-    hammad_.read_email(1)
-    hammad_.delete_email(1)
-    ahmed_.check_inbox()
+    ahmed.send_email(hammad, 'Hello', 'Hi Hammad!, just saying Hello')
+    hammad.check_inbox()
+    hammad.read_email(1)
+    hammad.delete_email(1)
+    ahmed.check_inbox()
 
 
 if __name__ == '__main__':
