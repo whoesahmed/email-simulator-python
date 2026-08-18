@@ -28,9 +28,9 @@ This is not just an email app — it's a clean demonstration of OOP principles:
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
-No external libraries needed — runs on pure Python.
+No external libraries needed!, runs on pure Python.
 
 ```bash
 # Clone the repo
@@ -115,7 +115,7 @@ Manages a list of emails — list, read, and delete by index.
 
 ## 👤 Author
 
-Built by **Ahmed** as a Python OOP practice project.
+Built by **Ahmed** as a Python OOP Project.
 
 ---
 
